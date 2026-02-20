@@ -1,0 +1,218 @@
+/* Header Design  */
+.navigation-wrap {
+    position: fixed;
+    width: 100%;
+    left: 0;
+    z-index: 1000;
+    -webkit-transition: all 0.3s ease-out;
+    transition: all 0.3s ease-out;
+}
+
+.navigation-wrap .nav-item {
+    padding: 0 0.625rem;
+    transition: all 0.3s linear;
+}
+
+.navbar-toggler:focus {
+    outline: unset;
+    border: unset;
+    box-shadow: none;
+}
+
+.nav-link {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    color:var(white)
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(yellow);
+}
+
+.navigation-wrap{
+    padding: 0.3125rem 1.4375rem;
+    box-shadow: none;
+    margin-left: 10px;
+}
+
+.navigation-wrap.scroll-on {
+    position: fixed;
+    padding: 0.3125rem 1.75rem 0 rgb(0,0,0,0.09);
+    transition: all 15s ease-in-out 0s;
+}
+
+.top-banner {
+    width: 100%;
+    background: url(bg-1.jpg) no-repeat center;
+    background-size: cover;
+    padding: 16.875rem;
+
+}
+
+.top-banner p {
+    color: white;
+}
+
+/* @keyframes (max-width: 911px) */
+
+.text-content {
+    width: 100%;
+}
+.navigation-wrap .navbar-brand img{
+height: 3.8125rem;
+}
+
+.navigation-wrap{
+    text-align: center;
+    background-color: white;
+}
+
+.navigation-wrap .nav-link {
+    line-height: 1.875rem;
+    color: black;
+}
+.top-banner{
+    padding: 10.375rem 0 9.375rem;
+}
+
+h1 {
+    font-size: 2.8rem;
+    font-size: 58px;
+    font-weight: 900;
+    color: white;
+    text-shadow: 1px 0 6px #000;
+}
+h1 span {
+    color: yellow;
+}
+
+h2 {
+    font-size: 1.3rem;
+    line-height: 28px;
+    font-weight: 700;
+    text-transform: capitalize;
+    font-family: Green;
+    color: green;
+
+}
+
+p {
+    font-size: 1rem;
+    color: gray;
+    font-weight: 400;
+    line-height: 1.75rem;
+    letter-spacing: 1px;
+}
+
+.main-btn {
+    display: inline-block;
+    padding: 0.625rem 1.875rem;
+    line-height: 1.562rem;
+    background-color: yellow;
+    border: 0,1875rem solid yellow;
+    color: black;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    border-radius: 0.5rem;
+    box-shadow: 0px 2px 10px 1px rgb(0 0 0 / 19%);
+    -webkit-transition: all 4s ease-out 0s;
+    -o-transition: all 4s ease-out 0s;
+    -moz-transition: all 4s ease-out 0s;
+    transition: all 4s ease-out 0s;
+}
+
+.main-btn:hover {
+    background-color: transparent;
+    color: yellow;
+}
+.wrapper {
+    padding-top: 4.25rem;
+    padding-bottom: 4.25rem;
+}
+
+.text-content {
+    width: 70%;
+    margin: auto;
+}
+/* our menu  */
+
+.our-menu .card {
+    border: none;
+}
+
+.our-menu .link-category-product {
+    position: relative;
+    display: block;
+    z-index: 1;
+}
+
+.our-menu .link-category-product::before {
+position: absolute;
+content: '';
+top: 50%;
+left: 50%;
+width: 100%;
+height: 100%;
+border-radius: 50%;
+border: 2px dotted var(green);
+z-index: -1;
+transform: translateX(-50%) translateY(-50%) scale(0);
+background-color: yellow;
+transition: all 4s ease ;
+}
+
+.card:hover .link-category-product::before {
+transform: translateX(-50%) translateY(-50%) scale(1);
+}
+ *,
+ *:after,
+ *:before {
+-webkit-box-sizing: border-box;
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+ }
+ :active
+ :hover 
+ :focus {
+    outline: 0 !important;
+    outline-offset: 0;
+ }
+ a
+ a:hover {
+    text-decoration: none;
+ }
+ a:hover {
+    color: yellow !important;
+ }
+ ul,ol {
+margin: 0;
+padding: 0;
+ }
+
+ /* :root {
+    --primary-color:#ffc222;
+    --secon
+ }
+ */
+ html {
+    scroll-behavior: smooth;
+ }
+
+ body {
+    font-family: yellow;
+    font-size: 100%;
+    font-weight: 400;
+ }
+
+ ::-webkit-scrollbar {
+    width: 0.625rem;
+ }
+
+ ::-webkit-scrollbar-thumb {
+    background: green;
+ }
+
